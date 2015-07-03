@@ -1,7 +1,9 @@
 ###Lien en relation :
 
 **API de génération d'image** : https://github.com/s992/ng-battlenet
+
 **Documentation angular** : https://docs.angularjs.org/api/ng/directive/select
+
 **Tuto sympa** : http://www.grafikart.fr/formations/angularjs/creer-directive
 
 ###json générator
